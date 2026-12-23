@@ -59631,6 +59631,7 @@ for(r=1;r<g.ax;++r)if(!B.b.dd(s,new A.auU(r))&&!a.n(0,r))return
 q=g.at
 if(q==null)return
 p=A.adl(g.gDk())
+if(p==null)p=q.db===0?0:null
 if(p==null)return
 q.db=p
 o=A.b([],t.s)
