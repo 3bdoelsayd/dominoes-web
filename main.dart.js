@@ -9314,7 +9314,7 @@ bcf(a,b,c){var s="american",r=B.c.aA(b,2,4),q=B.f.b3(a,s)?s:"egyptian"
 if(r===2)return q+"_1v1"
 if(r===3)return q+"_3p"
 return c?q+"_4_teams":q+"_4_solo"},
-r8(a){var s
+r8(a){var s="\u0623\u0645\u0631\u064a\u0643\u0627\u0646\u064a \u0641\u0631\u062f\u064a"
 switch(a){case"egyptian":s="\u0645\u0635\u0631\u064a"
 break
 case"american":s="\u0623\u0645\u0631\u064a\u0643\u0627\u0646\u064a"
@@ -9329,7 +9329,17 @@ case"egyptian_3p":s="\u0645\u0635\u0631\u064a \u062a\u0644\u0627\u062a\u0629"
 break
 case"allFives_4p":s="\u0623\u0645\u0631\u064a\u0643\u0627\u0646\u064a \u0631\u0628\u0627\u0639\u064a"
 break
-case"allFives_1v1":s="\u0623\u0645\u0631\u064a\u0643\u0627\u0646\u064a \u0641\u0631\u062f\u064a"
+case"allFives_1v1":break
+case"egyptian_4_teams":s="\u0645\u0635\u0631\u064a \u0641\u0631\u064a\u0642\u064a\u0646"
+break
+case"egyptian_4_solo":s="\u0645\u0635\u0631\u064a \u0643\u0644 \u0648\u0627\u062d\u062f \u0644\u0648\u062d\u062f\u0647"
+break
+case"american_1v1":break
+case"american_3p":s="\u0623\u0645\u0631\u064a\u0643\u0627\u0646\u064a \u062a\u0644\u0627\u062a\u0629"
+break
+case"american_4_teams":s="\u0623\u0645\u0631\u064a\u0643\u0627\u0646\u064a \u0641\u0631\u064a\u0642\u064a\u0646"
+break
+case"american_4_solo":s="\u0623\u0645\u0631\u064a\u0643\u0627\u0646\u064a \u0643\u0644 \u0648\u0627\u062d\u062f \u0644\u0648\u062d\u062f\u0647"
 break
 default:s=a
 break}return s},
