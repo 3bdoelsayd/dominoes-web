@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/gh/3bdoelsayd/dominoes-web@preview/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="dominoes">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>dominoes</title>
+  <!-- The boot screen is drawn by the browser before Flutter exists, so its
+       Arabic face has to be fetched first: without the preload the first
+       paint showed empty boxes until the font arrived, which read as a broken
+       page on a fresh tab. -->
+  <link rel="preload" href="assets/assets/fonts/Cairo.ttf?v=3" as="font" type="font/ttf" crossorigin>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    /* The table must never move under the player's finger: no pinch zoom, no
+       double-tap zoom, no rubber-band scroll. */
+    html, body {
+      touch-action: manipulation;
+      overscroll-behavior: none;
+      -webkit-text-size-adjust: 100%;
+    }
+  </style>
+</head>
+<body>
+  <!-- A boot screen that exists before Flutter does: on a slow or failed
+       start the page used to be plain white. It disappears on the first
+       Flutter frame, and offers a retry if the app never gets there. -->
+  <div id="boot">
+    <img src="assets/assets/brand_tile.png" alt="" />
+    <div class="boot-title">الدوسة</div>
+    <div class="boot-msg" id="bootMsg">بيحمّل…</div>
+    <button id="bootRetry" onclick="location.reload()">حاول تاني</button>
+  </div>
+  <style>
+    @font-face {
+      font-family: 'CairoBoot';
+      src: url('assets/assets/fonts/Cairo.ttf?v=3') format('truetype');
+      /* block, not swap: the fallback face has no Arabic glyphs, so swapping
+         painted a row of empty boxes until Cairo landed. */
+      font-display: block;
+    }
+    #boot {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: #0f3d2e;
+      color: #f5e9c9;
+      font-family: 'CairoBoot', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      z-index: 9999;
+    }
+    #boot img { width: 96px; height: 96px; object-fit: contain; }
+    #boot .boot-title { font-size: 34px; font-weight: 900; letter-spacing: 1px; }
+    #boot .boot-msg { font-size: 15px; opacity: 0.85; }
+    #boot button {
+      display: none;
+      margin-top: 6px;
+      padding: 10px 22px;
+      border: 0;
+      border-radius: 14px;
+      background: #e8c766;
+      color: #0f3d2e;
+      font-size: 16px;
+      font-weight: 800;
+    }
+  </style>
+  <script>
+    (function () {
+      var boot = document.getElementById('boot');
+      window.addEventListener('flutter-first-frame', function () {
+        if (boot) boot.style.display = 'none';
+      });
+      setTimeout(function () {
+        if (!boot || boot.style.display === 'none') return;
+        document.getElementById('bootMsg').textContent =
+            'التطبيق بيتأخر في التحميل. النت واصل؟';
+        document.getElementById('bootRetry').style.display = 'inline-block';
+      }, 15000);
+    })();
+  </script>
+
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
