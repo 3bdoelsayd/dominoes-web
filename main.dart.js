@@ -38819,7 +38819,7 @@ $iXB:1}
 A.b0A.prototype={
 $1(a){var s=A.eg().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/4d35714800b9266b6693a58e1225ecd7e9e45ed7/":s)+a},
+return(s==null?"canvaskit/":s)+a},
 $S:59}
 A.U9.prototype={
 l(){if(this.b)return
@@ -64961,8 +64961,8 @@ B.b.L(q,n)}}B.b.L(s,q)}else if(!q){q=A.b([],r)
 if(a3.f==null){n=a3.d
 m=B.u.aN_(28,8)
 m=A.nr(B.bc,!1,n,A.b4K(d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,"\u0627\u0644\u0643\u0648\u062f",d,d,d,d,d,d,d,d,d,!0,!0,!1,d,d,d,d,d,d,d,d,A.f2(d,d,B.SH,d,d,new A.aVU(a3),d,d,"\u0627\u0644\u0635\u0642",d),d,d,d,d,d),d,d,1,!1,new A.aVV(a3),d,m,B.y,B.acn,B.U,d)
-l=A.a2(A.adx(n.a.a).length===6?"":"\u0627\u0644\u0643\u0648\u062f 6 \u062d\u0631\u0648\u0641 \u0623\u0648 \u0623\u0631\u0642\u0627\u0645",d,d,d,d,B.u,B.y,d)
-m=A.b([m,B.az,l,B.aX,A.du(A.er(B.aji,a3.z||A.adx(n.a.a).length!==6?d:a3.ga5F(),d),60,d)],r)
+l=A.a2(A.adx(n.a.a).length>=4?"":"\u0627\u0643\u062a\u0628 \u0627\u0644\u0643\u0648\u062f \u0627\u0644\u0644\u064a \u0639\u0644\u0649 \u0634\u0627\u0634\u0629 \u0635\u0627\u062d\u0628\u0643",d,d,d,d,B.u,B.y,d)
+m=A.b([m,B.az,l,B.aX,A.du(A.er(B.aji,a3.z||A.adx(n.a.a).length<4?d:a3.ga5F(),d),60,d)],r)
 if(a3.x!=null){n=A.a2("\u0627\u0644\u0643\u0648\u062f \u063a\u0644\u0637 \u0623\u0648 \u0627\u0644\u063a\u0631\u0641\u0629 \u0627\u062a\u0642\u0641\u0644\u062a.",d,d,d,d,B.a1.bC(B.cE),B.y,d)
 B.b.L(m,A.b([B.T,n,A.f8(B.qp,a3.z?d:a3.ga5F(),d)],r))}B.b.L(q,m)}else{n=A.b([B.f1],r)
 if(a3.f.cx)B.b.L(n,A.b([A.a2("\u0627\u0644\u0645\u0636\u064a\u0641 \u062e\u0631\u062c\u060c \u0627\u0644\u063a\u0631\u0641\u0629 \u0627\u062a\u0642\u0641\u0644\u062a.",d,d,d,d,B.a1.bC(B.cE),B.y,d),B.be,A.er(B.ak9,new A.aVW(a4),d)],r))
