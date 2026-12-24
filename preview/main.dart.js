@@ -64682,13 +64682,20 @@ if(r!=null)r.O(s.gek())
 s.Q=a
 a.a1(s.gek())
 s.a9()},
-Bn(){var s=0,r=A.o(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e
-var $async$Bn=A.k(function(a,b){if(a===1){o.push(b)
+Bn(){var s=0,r=A.o(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c,b
+var $async$Bn=A.k(function(a,a0){if(a===1){o.push(a0)
 s=p}for(;;)switch(s){case 0:if(n.at||n.as!=null||n.ay){s=1
 break}g=n.y
 m=g.cy
 l=g.dy
-if(m==null||l==null||l.length===0){s=1
+f=g.r
+e=l
+d=v.G
+d.takeover="start seat:"+f+" code:"+A.i(e==null?"-":e)+" copy:"+(m!=null)
+if(m==null||l==null||l.length===0){g=g.r
+f=l
+d.takeover="skip seat:"+g+" code:"+A.i(f==null?"-":f)+" copy:"+(m!=null)
+s=1
 break}if(m.a.db!==0){s=1
 break}n.at=!0
 p=4
@@ -64701,10 +64708,11 @@ case 10:s=8
 break
 case 9:s=11
 return A.e(A.aEK(l,0,$.kL,A.ky(g.fy,t.SR),g.fx,m,"",g.r),$async$Bn)
-case 11:case 8:j=b
+case 11:case 8:j=a0
 if(n.ay){j.l()
 s=1
-break}i=A.b5t(j)
+break}d.takeover="hosting seat:"+j.Q
+i=A.b5t(j)
 n.as=i
 n.a5D(i)
 g.l()
@@ -64712,10 +64720,11 @@ p=2
 s=6
 break
 case 4:p=3
-e=o.pop()
-h=A.V(e)
+b=o.pop()
+h=A.V(b)
 n.at=!1
 n.ax=!0
+d.takeover="failed "+A.i(h)
 g.z="\u062a\u0633\u0644\u064a\u0645 \u0627\u0644\u063a\u0631\u0641\u0629: "+A.i(h)
 g.c.D(0,null)
 n.a9()
