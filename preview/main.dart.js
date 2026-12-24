@@ -59900,7 +59900,7 @@ if(k.d!==B.am)return
 r=k.f
 q=k.b
 if(!q[r].w&&s.h_(r).length===0){l.f=A.bF(B.jV,new A.auG(l,r,k.e*1e5+k.as.length))
-return}if(r===0)return
+return}if(r===0&&!q[0].w)return
 p=l.c
 o=A.r(p).i("b6<2>")
 n=o.i("ai<u.E>")
