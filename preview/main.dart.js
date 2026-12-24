@@ -10142,16 +10142,16 @@ _.cx=!1
 _.dy=_.cy=null
 _.fx=4
 _.fy=g
-_.go=!1
-_.k1=_.id=null
-_.k2=!1
-_.k3=-1
-_.k4=null
-_.ok=""
-_.p1=0
-_.p2=!1
-_.p3=null
-_.p4=!1},
+_.id=_.go=!1
+_.k2=_.k1=null
+_.k3=!1
+_.k4=-1
+_.ok=null
+_.p1=""
+_.p2=0
+_.p3=!1
+_.p4=null
+_.R8=!1},
 auD:function auD(a){this.a=a},
 auE:function auE(a){this.a=a},
 auw:function auw(a){this.a=a},
@@ -12112,7 +12112,7 @@ _.fx$=_.fr$=0},
 axI:function axI(a){this.a=a},
 b63(a){var s=new A.Bo(a,$.ao())
 s.a5D(A.bd2(a))
-a.k4=s.gaI_()
+a.ok=s.gaI_()
 return s},
 Bo:function Bo(a,b){var _=this
 _.y=a
@@ -60122,17 +60122,17 @@ q.R3()
 p=q.Q
 if(p!=null)p.S()
 q.Q=A.fm(B.dq,new A.auD(q))
-p=q.id
+p=q.k1
 if(p!=null)p.S()
-q.id=A.fm(B.hT,new A.auE(q))
+q.k1=A.fm(B.hT,new A.auE(q))
 return A.m(null,r)}})
 return A.n($async$Jp,r)},
 a45(){var s,r=this
-if(r.k2||r.k1!=null)return
+if(r.k3||r.k2!=null)return
 s=r.cy
-if(s==null||r.k4==null)return
+if(s==null||r.ok==null)return
 if(s.a.db!==0)return
-r.k1=A.bF(B.dp,new A.auw(r))},
+r.k2=A.bF(B.dp,new A.auw(r))},
 R1(){var s,r=J.b4_($.yq().a)
 if(r.length===0||r===this.as)return
 this.as=r
@@ -60170,26 +60170,27 @@ k=m?d:r.z.c
 if(m)m="-"
 else{m=r.z.a
 j=A.a0(m).i("a7<1,t>")
-m=A.M(new A.a7(m,new A.aux(),j),j.i("ak.E"))}e.ok="seat:"+q+" t:"+p+" "+o+" err:"+n+" r:"+A.i(l)+" open:"+A.i(k)+" arms:"+A.i(m)
+m=A.M(new A.a7(m,new A.aux(),j),j.i("ak.E"))}e.p1="seat:"+q+" t:"+p+" "+o+" err:"+n+" r:"+A.i(l)+" open:"+A.i(k)+" arms:"+A.i(m)
 q=J.c(a0.h(0,"t"),"ERROR")
 p=$.cW
 if(q)A.hA(p,"client-room-error",A.i(a0.h(0,c)))
 else A.b6p(p,"c-in-"+A.i(a0.h(0,"t")),"",15)
 if(e.go)e.go=!1
-if(!J.c(a0.h(0,"t"),"CLAIM")&&e.k1!=null){q=e.k1
+if(e.id)e.id=!1
+if(!J.c(a0.h(0,"t"),"CLAIM")&&e.k2!=null){q=e.k2
 if(q!=null)q.S()
-e.k1=null}if(e.cx){e.cx=!1
+e.k2=null}if(e.cx){e.cx=!1
 e.z="\u0627\u0644\u0627\u062a\u0635\u0627\u0644 \u0628\u0627\u0644\u063a\u0631\u0641\u0629 \u0631\u062c\u0639 \u2713"
-e.c.D(0,d)}switch(a0.h(0,"t")){case"CLOSED":e.go=!0
+e.c.D(0,d)}switch(a0.h(0,"t")){case"CLOSED":e.id=e.go=!0
 e.c.D(0,d)
 e.a45()
 break
 case"CLAIM":i=A.by(a0.h(0,b))
 if(i==null)i=99
-if(i<e.r){e.k3=i
-q=e.k1
+if(i<e.r){e.k4=i
+q=e.k2
 if(q!=null)q.S()
-e.k1=null}break
+e.k2=null}break
 case"WELCOME":q=A.by(a0.h(0,b))
 e.r=q==null?e.r:q
 q=A.b2(a0.h(0,"token"))
@@ -60225,8 +60226,8 @@ break
 case"STATE":g=A.by(a0.h(0,"ts"))
 if(g==null)g=0
 q=g!==0
-if(q&&g<e.p1)break
-if(q)e.p1=g
+if(q&&g<e.p2)break
+if(q)e.p2=g
 e.x=A.Hp(t.a.a(a0.h(0,"state")))
 break
 case"FULL":s=a0.h(0,"state")
@@ -60247,7 +60248,7 @@ break
 case"ERROR":q=A.b2(a0.h(0,c))
 e.z=q==null?"\u062e\u0637\u0623":q
 break
-case"REACT":q=e.p3
+case"REACT":q=e.p4
 if(q!=null){p=A.by(a0.h(0,b))
 if(p==null)p=-1
 o=a0.h(0,"text")
@@ -60258,14 +60259,14 @@ this.mB(A.S(["t","REACT","text",s],t.N,t.z))},
 mB(a){this.a.eO(a).dB(new A.auC(this))},
 l(){var s=0,r=A.o(t.H),q,p=2,o=[],n=this,m,l,k
 var $async$l=A.k(function(a,b){if(a===1){o.push(b)
-s=p}for(;;)switch(s){case 0:if(n.p4){s=1
-break}n.p4=!0
+s=p}for(;;)switch(s){case 0:if(n.R8){s=1
+break}n.R8=!0
 A.b2z(!1)
 m=n.Q
 if(m!=null)m.S()
-m=n.id
-if(m!=null)m.S()
 m=n.k1
+if(m!=null)m.S()
+m=n.k2
 if(m!=null)m.S()
 $.yq().O(n.gAS())
 try{n.mB(A.S(["t","LEAVE"],t.N,t.z))}catch(j){}m=n.b
@@ -60294,27 +60295,28 @@ $1(a){return this.a.R3()},
 $S:26}
 A.auE.prototype={
 $1(a){var s,r=this,q=$.tO().a
-if(!q&&r.a.p2){q=r.a
-q.p2=!1
-q.R3()}else if(q)r.a.p2=!0
+if(!q&&r.a.p3){q=r.a
+q.p3=!1
+q.R3()}else if(q)r.a.p3=!0
 q=r.a
 s=new A.bv(Date.now(),0,!1).eu(q.CW).a
 if(s>12e6&&!q.cx){q.cx=!0
 q.z="\u0627\u0644\u0646\u062a \u0642\u0637\u0639. \u0628\u0646\u062d\u0627\u0648\u0644 \u0646\u0631\u062c\u0639 \u0644\u0644\u063a\u0631\u0641\u0629 \u0644\u0648\u062d\u062f\u0646\u0627\u2026"
 q.c.D(0,null)}if(s>55e6&&!q.go){q.go=!0
 q.c.D(0,null)
-q.a45()}},
+q.a45()}if(q.go&&s>9e7&&!q.id){q.id=!0
+q.c.D(0,null)}},
 $S:26}
 A.auw.prototype={
 $0(){var s,r=this.a
-r.k1=null
-if(r.k2)return
-s=r.k3
+r.k2=null
+if(r.k3)return
+s=r.k4
 if(s>=0&&s<r.r)return
-r.k2=!0
+r.k3=!0
 A.Eh("claim","seat "+r.r)
 r.mB(A.S(["t","CLAIM","seat",r.r],t.N,t.z))
-r=r.k4
+r=r.ok
 if(r!=null)r.$0()},
 $S:0}
 A.aux.prototype={
@@ -64605,15 +64607,15 @@ anU(a){var s=this,r=s.y,q=r.c
 q=new A.bM(q,A.r(q).i("bM<1>")).h0(new A.auu(s))
 s.z!==$&&A.ar()
 s.z=q
-r.p3=$.SP().gYw()},
+r.p4=$.SP().gYw()},
 gkj(){if($.tO().a)return B.kw
 var s=this.y
-if(s.go)return B.UU
+if(s.id)return B.UU
 return s.b!=null?B.os:B.kw},
 DR(a,b){var s=this.y
 if(a===s.r)s.MX(b)},
-gxz(){return this.y.ok},
-gKG(){return this.y.go},
+gxz(){return this.y.p1},
+gKG(){return this.y.id},
 gd7(){var s=this.y.x
 s.toString
 return new A.lq(s)},
@@ -65528,7 +65530,7 @@ l=A.a2(A.adD(n.a.a).length>=4?"":"\u0627\u0643\u062a\u0628 \u0627\u0644\u0643\u0
 m=A.b([m,B.ay,l,B.aX,A.dv(A.es(B.ajk,a3.Q||A.adD(n.a.a).length<4?d:a3.ga5Q(),d),60,d)],r)
 if(a3.y!=null){n=A.a2("\u0627\u0644\u0643\u0648\u062f \u063a\u0644\u0637 \u0623\u0648 \u0627\u0644\u063a\u0631\u0641\u0629 \u0627\u062a\u0642\u0641\u0644\u062a.",d,d,d,d,B.a0.bC(B.cE),B.x,d)
 B.b.L(m,A.b([B.T,n,A.f9(B.qo,a3.Q?d:a3.ga5Q(),d)],r))}B.b.L(q,m)}else{n=A.b([B.f1],r)
-if(a3.f.go)B.b.L(n,A.b([A.a2("\u0627\u0644\u0645\u0636\u064a\u0641 \u062e\u0631\u062c\u060c \u0627\u0644\u063a\u0631\u0641\u0629 \u0627\u062a\u0642\u0641\u0644\u062a.",d,d,d,d,B.a0.bC(B.cE),B.x,d),B.be,A.es(B.akc,new A.aWj(a4),d)],r))
+if(a3.f.id)B.b.L(n,A.b([A.a2("\u0627\u0644\u0645\u0636\u064a\u0641 \u062e\u0631\u062c\u060c \u0627\u0644\u063a\u0631\u0641\u0629 \u0627\u062a\u0642\u0641\u0644\u062a.",d,d,d,d,B.a0.bC(B.cE),B.x,d),B.be,A.es(B.akc,new A.aWj(a4),d)],r))
 else{m=a3.x
 if(m==null)m=A.adD(a3.d.a.a)
 l=A.ky(a3.f.d,t.SR)
